@@ -1,4 +1,4 @@
-import LeadingLogo from "../../img/oftb-logo.png";
+import LeadingLogo from "../../img/oftb-logo.webp";
 import OFTBook from "../../img/oftb-big.jpg";
 import { Sparkle } from "@phosphor-icons/react";
 import WelcomeStyles from "./WelcomeCard.module.scss";

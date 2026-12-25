@@ -1,7 +1,7 @@
 import { useRef, useEffect } from 'react';
 import { Sparkle } from '@phosphor-icons/react';
 import YourStoriesStyles from './YourStories.module.scss';
-import OFTBLogo from "../../img/oftb-logo.png";
+import OFTBLogo from "../../img/oftb-logo.webp";
 import BuyButton from '../BuyButton/BuyButton';
 import emailjs from '@emailjs/browser';
 import ReactGA from 'react-ga4';

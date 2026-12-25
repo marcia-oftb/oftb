@@ -7,7 +7,7 @@ html {
     scroll-behavior: smooth;
 }
 body {
-    background-image: url(/src/img/welcome-bg.png);
+    background-image: url(/src/img/welcome-bg.webp);
     background-size: contain;
 }
 
