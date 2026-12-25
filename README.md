@@ -20,7 +20,7 @@ The OFTB site is **fully responsive**, offering a seamless experience across dev
 
 - 📱 **Mobile-friendly layout**  
 - 💻 **Optimized for desktops and tablets**  
-- ⚙️ Built with **Tailwind CSS** for flexible, utility-based responsiveness
+- ⚙️ Built with **CSS Modules and Sass**, using media queries for responsiveness
 
 Try resizing your browser or visiting on your phone — the content adapts gracefully.
 
@@ -45,10 +45,9 @@ Try resizing your browser or visiting on your phone — the content adapts grace
 | Tool           | Purpose                    |
 |----------------|----------------------------|
 | React          | UI framework               |
-| Vite           | Dev server & bundler       |
-| Tailwind CSS   | Styling & responsive design|
-| Lucide Icons   | Iconography                |
-| React Router   | Page navigation            |
+| Create React App | Dev server & bundler (`react-scripts`) |
+| CSS Modules & Sass | Styling & responsive design |
+| Phosphor Icons | Iconography                |
 
 ---
 
@@ -58,4 +57,5 @@ Try resizing your browser or visiting on your phone — the content adapts grace
 git clone https://github.com/ogmela/OFTB.git
 cd OFTB
 npm install
-npm run dev
+npm start
+```
